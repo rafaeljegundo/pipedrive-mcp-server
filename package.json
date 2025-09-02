@@ -1,0 +1,27 @@
+{
+  "name": "@pipedrive/mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for Pipedrive CRM - fetch deals, activities, and insights",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "pipedrive",
+    "crm",
+    "sales",
+    "model-context-protocol"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.6.0",
+    "dotenv": "^16.4.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

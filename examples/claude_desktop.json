@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "pipedrive": {
+      "command": "node",
+      "args": ["/Users/yourusername/pipedrive-mcp/src/index.js"],
+      "env": {
+        "PIPEDRIVE_API_TOKEN": "your_pipedrive_api_token_here",
+        "DEFAULT_PIPELINE_ID": "1"
+      }
+    },
+    "pipedrive-with-ai": {
+      "command": "node", 
+      "args": ["/Users/yourusername/pipedrive-mcp/src/index.js"],
+      "env": {
+        "PIPEDRIVE_API_TOKEN": "your_pipedrive_api_token_here",
+        "OPENAI_API_KEY": "your_openai_api_key_here",
+        "OPENAI_BASE_URL": "https://api.openai.com/v1",
+        "DEFAULT_PIPELINE_ID": "1"
+      }
+    }
+  }
+}
